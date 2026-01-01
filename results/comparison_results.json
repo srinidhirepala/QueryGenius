@@ -1,0 +1,1294 @@
+[
+  {
+    "query_id": 1,
+    "query": "What are the key components of the Transformer architecture?",
+    "category": "factual",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "of the sequence. As a result, it became the go-to architecture in many fields, frequently replacing sophisticated recurrent or convolutional neural networks with a far more efficient structure 35. In this regard, it is especially important for LLM applications. Figure 4 depicts the transformer models architecture. Transformer architecture consists of seven key components. A demonstration of each of the components is shown below 10. 4.1 Inputs and Input Embeddings The ML models use user-entered tokens as",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 5
+      },
+      {
+        "rank": 2,
+        "content": "Figure 1: The Transformer - model architecture. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively. 3.1 Encoder and Decoder Stacks Encoder: The encoder is composed of a stack of N  6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, position- wise fully connected",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 2
+      },
+      {
+        "rank": 3,
+        "content": "evaluate this idea. Ashish, with Illia, designed and implemented the first Transformer models and has been crucially involved in every aspect of this work. Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail. Niki designed, implemented, tuned and evaluated countless model variants in our original codebase and tensor2tensor. Llion also experimented with novel model variants, was",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 0
+      },
+      {
+        "rank": 4,
+        "content": "architec- ture is a multi-layer bidirectional Transformer en- coder based on the original implementation de- scribed in Vaswani et al. (2017) and released in the tensor2tensor library.1 Because the use of Transformers has become common and our im- plementation is almost identical to the original, we will omit an exhaustive background descrip- tion of the model architecture and refer readers to Vaswani et al. (2017) as well as excellent guides such as The Annotated Transformer.2 In this work, we denote the",
+        "source": "bert_pretraining.pdf",
+        "page": 2
+      },
+      {
+        "rank": 5,
+        "content": "a strict ac- curacy improvement across all four datasets, even for MRPC which only has 3,600 labeled train- ing examples, and is substantially different from the pre-training tasks. It is also perhaps surpris- ing that we are able to achieve such signi\ufb01cant improvements on top of models which are al- ready quite large relative to the existing literature. For example, the largest Transformer explored in Vaswani et al. (2017) is (L6, H1024, A16) with 100M parameters for the encoder, and the largest",
+        "source": "bert_pretraining.pdf",
+        "page": 7
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "of the sequence. As a result, it became the go-to architecture in many fields, frequently replacing sophisticated recurrent or convolutional neural networks with a far more efficient structure 35. In this regard, it is especially important for LLM applications. Figure 4 depicts the transformer models architecture. Transformer architecture consists of seven key components. A demonstration of each of the components is shown below 10. 4.1 Inputs and Input Embeddings The ML models use user-entered tokens as",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 5,
+        "rerank_score": 7.865377426147461
+      },
+      {
+        "rank": 2,
+        "content": "Figure 1: The Transformer - model architecture. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively. 3.1 Encoder and Decoder Stacks Encoder: The encoder is composed of a stack of N  6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, position- wise fully connected",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 2,
+        "rerank_score": 3.209731101989746
+      },
+      {
+        "rank": 3,
+        "content": "architec- ture is a multi-layer bidirectional Transformer en- coder based on the original implementation de- scribed in Vaswani et al. (2017) and released in the tensor2tensor library.1 Because the use of Transformers has become common and our im- plementation is almost identical to the original, we will omit an exhaustive background descrip- tion of the model architecture and refer readers to Vaswani et al. (2017) as well as excellent guides such as The Annotated Transformer.2 In this work, we denote the",
+        "source": "bert_pretraining.pdf",
+        "page": 2,
+        "rerank_score": -2.751946449279785
+      },
+      {
+        "rank": 4,
+        "content": "evaluate this idea. Ashish, with Illia, designed and implemented the first Transformer models and has been crucially involved in every aspect of this work. Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail. Niki designed, implemented, tuned and evaluated countless model variants in our original codebase and tensor2tensor. Llion also experimented with novel model variants, was",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 0,
+        "rerank_score": -4.356542587280273
+      },
+      {
+        "rank": 5,
+        "content": "a strict ac- curacy improvement across all four datasets, even for MRPC which only has 3,600 labeled train- ing examples, and is substantially different from the pre-training tasks. It is also perhaps surpris- ing that we are able to achieve such signi\ufb01cant improvements on top of models which are al- ready quite large relative to the existing literature. For example, the largest Transformer explored in Vaswani et al. (2017) is (L6, H1024, A16) with 100M parameters for the encoder, and the largest",
+        "source": "bert_pretraining.pdf",
+        "page": 7,
+        "rerank_score": -7.070631980895996
+      }
+    ],
+    "baseline_time": 0.016981840133666992,
+    "improved_time": 0.30345773696899414
+  },
+  {
+    "query_id": 2,
+    "query": "How does BERT differ from GPT in terms of training objectives?",
+    "category": "factual",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "pus. In fact, many of the design decisions in BERT were intentionally made to make it as close to GPT as possible so that the two methods could be minimally compared. The core argument of this work is that the bi-directionality and the two pre- training tasks presented in Section 3.1 account for the majority of the empirical improvements, but we do note that there are several other differences between how BERT and GPT were trained:  GPT is trained on the BooksCorpus (800M words); BERT is trained on the",
+        "source": "bert_pretraining.pdf",
+        "page": 13
+      },
+      {
+        "rank": 2,
+        "content": "BERT (Ours) Trm Trm Trm Trm Trm Trm ... ... Trm Trm Trm Trm Trm Trm ... ... OpenAI GPT Lstm ELMo Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm T1 T2 TN... ... ... ... ... E1 E2 EN... T1 T2 TN... E1 E2 EN... T1 T2 TN... E1 E2 EN... Figure 3: Differences in pre-training model architectures. BERT uses a bidirectional Transformer. OpenAI GPT uses a left-to-right Transformer. ELMo uses the concatenation of independently trained left-to-right and right-to- left LSTMs to generate features for downstream",
+        "source": "bert_pretraining.pdf",
+        "page": 12
+      },
+      {
+        "rank": 3,
+        "content": "BooksCorpus (800M words); BERT is trained on the BooksCor- pus (800M words) and Wikipedia (2,500M words).  GPT uses a sentence separator ( SEP) and classi\ufb01er token ( CLS) which are only in- troduced at \ufb01ne-tuning time; BERT learns SEP, CLS and sentence AB embed- dings during pre-training.  GPT was trained for 1M steps with a batch size of 32,000 words; BERT was trained for 1M steps with a batch size of 128,000 words.  GPT used the same learning rate of 5e-5 for all \ufb01ne-tuning experiments; BERT chooses a",
+        "source": "bert_pretraining.pdf",
+        "page": 13
+      },
+      {
+        "rank": 4,
+        "content": "examples), whereas BERT was \ufb01rst \ufb01ne-tuned on MultiNLI (392K examples) and SW AG (113K examples) before further \ufb01ne-tuning on the SuperGLUE training set (for a total of 630K \ufb01ne-tuning examples). We \ufb01nd the difference in performance between the BERT-Large and BERT to be roughly equivalent to the difference between GPT-3 with one example per context versus eight examples per context. and MultiRC, we sampled a new set of examples to use in the context for each problem. For WSC and MultiRC, we used the same",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 19
+      },
+      {
+        "rank": 5,
+        "content": "on 8 NVIDIA V100 GPUs based on weights exported fromthe original pretrained BERT model, that is,formally, thisisadditionaltraining.Notethatthetotalvolumeofthebiomedicalcorpuswas18billionwords,whilethe volume for trainingthe original model wasonly3.3billion.Thelearningprocessisschematicallyshowninthefigure: Source:36Unlike SciBERT, the authors of this model did notuse a specialized dictionary to tokenize text.The BioBERT training process, like most similar models, consists of two parts: initial training",
+        "source": "BERTreviewKoroteev.pdf",
+        "page": 9
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "pus. In fact, many of the design decisions in BERT were intentionally made to make it as close to GPT as possible so that the two methods could be minimally compared. The core argument of this work is that the bi-directionality and the two pre- training tasks presented in Section 3.1 account for the majority of the empirical improvements, but we do note that there are several other differences between how BERT and GPT were trained:  GPT is trained on the BooksCorpus (800M words); BERT is trained on the",
+        "source": "bert_pretraining.pdf",
+        "page": 13,
+        "rerank_score": 6.4779534339904785
+      },
+      {
+        "rank": 2,
+        "content": "BooksCorpus (800M words); BERT is trained on the BooksCor- pus (800M words) and Wikipedia (2,500M words).  GPT uses a sentence separator ( SEP) and classi\ufb01er token ( CLS) which are only in- troduced at \ufb01ne-tuning time; BERT learns SEP, CLS and sentence AB embed- dings during pre-training.  GPT was trained for 1M steps with a batch size of 32,000 words; BERT was trained for 1M steps with a batch size of 128,000 words.  GPT used the same learning rate of 5e-5 for all \ufb01ne-tuning experiments; BERT chooses a",
+        "source": "bert_pretraining.pdf",
+        "page": 13,
+        "rerank_score": 4.74658203125
+      },
+      {
+        "rank": 3,
+        "content": "examples), whereas BERT was \ufb01rst \ufb01ne-tuned on MultiNLI (392K examples) and SW AG (113K examples) before further \ufb01ne-tuning on the SuperGLUE training set (for a total of 630K \ufb01ne-tuning examples). We \ufb01nd the difference in performance between the BERT-Large and BERT to be roughly equivalent to the difference between GPT-3 with one example per context versus eight examples per context. and MultiRC, we sampled a new set of examples to use in the context for each problem. For WSC and MultiRC, we used the same",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 19,
+        "rerank_score": 4.06373405456543
+      },
+      {
+        "rank": 4,
+        "content": "BERT (Ours) Trm Trm Trm Trm Trm Trm ... ... Trm Trm Trm Trm Trm Trm ... ... OpenAI GPT Lstm ELMo Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm Lstm T1 T2 TN... ... ... ... ... E1 E2 EN... T1 T2 TN... E1 E2 EN... T1 T2 TN... E1 E2 EN... Figure 3: Differences in pre-training model architectures. BERT uses a bidirectional Transformer. OpenAI GPT uses a left-to-right Transformer. ELMo uses the concatenation of independently trained left-to-right and right-to- left LSTMs to generate features for downstream",
+        "source": "bert_pretraining.pdf",
+        "page": 12,
+        "rerank_score": 1.8559491634368896
+      },
+      {
+        "rank": 5,
+        "content": "on 8 NVIDIA V100 GPUs based on weights exported fromthe original pretrained BERT model, that is,formally, thisisadditionaltraining.Notethatthetotalvolumeofthebiomedicalcorpuswas18billionwords,whilethe volume for trainingthe original model wasonly3.3billion.Thelearningprocessisschematicallyshowninthefigure: Source:36Unlike SciBERT, the authors of this model did notuse a specialized dictionary to tokenize text.The BioBERT training process, like most similar models, consists of two parts: initial training",
+        "source": "BERTreviewKoroteev.pdf",
+        "page": 9,
+        "rerank_score": 0.06597068905830383
+      }
+    ],
+    "baseline_time": 0.02086043357849121,
+    "improved_time": 0.22820067405700684
+  },
+  {
+    "query_id": 3,
+    "query": "What is the computational complexity of self-attention mechanisms?",
+    "category": "factual",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "of self-attention we consider three desiderata. One is the total computational complexity per layer. Another is the amount of computation that can be parallelized, as measured by the minimum number of sequential operations required. The third is the path length between long-range dependencies in the network. Learning long-range dependencies is a key challenge in many sequence transduction tasks. One key factor affecting the ability to learn such dependencies is the length of the paths forward and backward",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 5
+      },
+      {
+        "rank": 2,
+        "content": "number of sequentially executed operations, whereas a recurrent layer requires O(n) sequential operations. In terms of computational complexity, self-attention layers are faster than recurrent layers when the sequence 6",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 5
+      },
+      {
+        "rank": 3,
+        "content": "in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet. This makes it more difficult to learn dependencies between distant positions  12. In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention as described in section 3.2. Self-attention, sometimes called intra-attention is an attention mechanism relating",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 1
+      },
+      {
+        "rank": 4,
+        "content": "is the length of the paths forward and backward signals have to traverse in the network. The shorter these paths between any combination of positions in the input and output sequences, the easier it is to learn long-range dependencies 12. Hence we also compare the maximum path length between any two input and output positions in networks composed of the different layer types. As noted in Table 1, a self-attention layer connects all positions with a constant number of sequentially executed operations,",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 5
+      },
+      {
+        "rank": 5,
+        "content": "be just - this is what we are missing , in my opinion . EOS pad Figure 5: Many of the attention heads exhibit behaviour that seems related to the structure of the sentence. We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. The heads clearly learned to perform different tasks. 15",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 14
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "of self-attention we consider three desiderata. One is the total computational complexity per layer. Another is the amount of computation that can be parallelized, as measured by the minimum number of sequential operations required. The third is the path length between long-range dependencies in the network. Learning long-range dependencies is a key challenge in many sequence transduction tasks. One key factor affecting the ability to learn such dependencies is the length of the paths forward and backward",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 5,
+        "rerank_score": 4.687055587768555
+      },
+      {
+        "rank": 2,
+        "content": "number of sequentially executed operations, whereas a recurrent layer requires O(n) sequential operations. In terms of computational complexity, self-attention layers are faster than recurrent layers when the sequence 6",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 5,
+        "rerank_score": 4.275723934173584
+      },
+      {
+        "rank": 3,
+        "content": "in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet. This makes it more difficult to learn dependencies between distant positions  12. In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention as described in section 3.2. Self-attention, sometimes called intra-attention is an attention mechanism relating",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 1,
+        "rerank_score": 2.408747434616089
+      },
+      {
+        "rank": 4,
+        "content": "be just - this is what we are missing , in my opinion . EOS pad Figure 5: Many of the attention heads exhibit behaviour that seems related to the structure of the sentence. We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. The heads clearly learned to perform different tasks. 15",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 14,
+        "rerank_score": -2.069309711456299
+      },
+      {
+        "rank": 5,
+        "content": "is the length of the paths forward and backward signals have to traverse in the network. The shorter these paths between any combination of positions in the input and output sequences, the easier it is to learn long-range dependencies 12. Hence we also compare the maximum path length between any two input and output positions in networks composed of the different layer types. As noted in Table 1, a self-attention layer connects all positions with a constant number of sequentially executed operations,",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 5,
+        "rerank_score": -2.212880849838257
+      }
+    ],
+    "baseline_time": 0.019853830337524414,
+    "improved_time": 0.13760614395141602
+  },
+  {
+    "query_id": 4,
+    "query": "What are the main advantages of using positional encodings?",
+    "category": "factual",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "and training stability of LLMs. BLOOM 13 finds ALiBi outperforms learned and rotary positional encodings. Contrary to this, GLM-130B 33 identifies rotary positional encoding as being better than ALiBi. So, there is no conclusion in the literature about positional encodings yet. Parallel Attention: In this type of attention, feed-forward and attention layers are parallel to each other rather than sequen- tial in a transformer block. It has been shown to reduce train- ing time by 15. There is no evidence of",
+        "source": "LLM_IEEE.pdf",
+        "page": 22
+      },
+      {
+        "rank": 2,
+        "content": "in trans- former 64, where a positional embedding vector is added to the token embedding. Variants of positional embedding include absolute, relative, or learned positional encodings. Within rel- ative encoding, Alibi and RoPE are two widely used positional embeddings in LLMs. Alibi 65: It subtracts a scalar bias from the attention score that increases with the distance between token positions. This favors using recent tokens for attention. RoPE 66: It rotates query and key representations at an an- gle",
+        "source": "LLM_IEEE.pdf",
+        "page": 3
+      },
+      {
+        "rank": 3,
+        "content": "tokenization process. Some of the commonly used tokenization schemes in LLMs include wordpiece 62, byte pair encoding (BPE) 61, and un- igramLM 60. Readers are encouraged to refer to 63 for a detailed survey. 2.2. Encoding Positions The transformer processes input sequences in parallel and independently of each other. Moreover, the attention mod- ule in the transformer does not capture positional information. As a result, positional encodings were introduced in trans- former 64, where a positional",
+        "source": "LLM_IEEE.pdf",
+        "page": 3
+      },
+      {
+        "rank": 4,
+        "content": "query and key representations at an an- gle proportional to the token absolute position in the input sequence, resulting in a relative positional encoding scheme which decays with the distance between the tokens. 2.3. Attention in LLMs Attention assigns weights to input tokens based on impor- tance so that the model gives more emphasis to relevant tokens. Attention in transformers 64 calculates query, key, and value mappings for input sequences, where the attention score is obtained by multiplying the",
+        "source": "LLM_IEEE.pdf",
+        "page": 3
+      },
+      {
+        "rank": 5,
+        "content": "of inputs. To remedy the issue, positional encoding may be utilized to encode each words location in the input sequence as a collection of integers. The Transformer model accepts these integers and input embeddings while adding positional encoding to the transformer architecture allows GPT to grasp sentence word order better and provide grammatically accurate and semantically relevant output. The positional encoding part is displayed in Figure 4B. 4.3 Encoder The encoder is part of the neural network that",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 6
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "of inputs. To remedy the issue, positional encoding may be utilized to encode each words location in the input sequence as a collection of integers. The Transformer model accepts these integers and input embeddings while adding positional encoding to the transformer architecture allows GPT to grasp sentence word order better and provide grammatically accurate and semantically relevant output. The positional encoding part is displayed in Figure 4B. 4.3 Encoder The encoder is part of the neural network that",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 6,
+        "rerank_score": 5.04581880569458
+      },
+      {
+        "rank": 2,
+        "content": "and training stability of LLMs. BLOOM 13 finds ALiBi outperforms learned and rotary positional encodings. Contrary to this, GLM-130B 33 identifies rotary positional encoding as being better than ALiBi. So, there is no conclusion in the literature about positional encodings yet. Parallel Attention: In this type of attention, feed-forward and attention layers are parallel to each other rather than sequen- tial in a transformer block. It has been shown to reduce train- ing time by 15. There is no evidence of",
+        "source": "LLM_IEEE.pdf",
+        "page": 22,
+        "rerank_score": 1.8231135606765747
+      },
+      {
+        "rank": 3,
+        "content": "in trans- former 64, where a positional embedding vector is added to the token embedding. Variants of positional embedding include absolute, relative, or learned positional encodings. Within rel- ative encoding, Alibi and RoPE are two widely used positional embeddings in LLMs. Alibi 65: It subtracts a scalar bias from the attention score that increases with the distance between token positions. This favors using recent tokens for attention. RoPE 66: It rotates query and key representations at an an- gle",
+        "source": "LLM_IEEE.pdf",
+        "page": 3,
+        "rerank_score": 1.6057186126708984
+      },
+      {
+        "rank": 4,
+        "content": "tokenization process. Some of the commonly used tokenization schemes in LLMs include wordpiece 62, byte pair encoding (BPE) 61, and un- igramLM 60. Readers are encouraged to refer to 63 for a detailed survey. 2.2. Encoding Positions The transformer processes input sequences in parallel and independently of each other. Moreover, the attention mod- ule in the transformer does not capture positional information. As a result, positional encodings were introduced in trans- former 64, where a positional",
+        "source": "LLM_IEEE.pdf",
+        "page": 3,
+        "rerank_score": 0.6992459297180176
+      },
+      {
+        "rank": 5,
+        "content": "query and key representations at an an- gle proportional to the token absolute position in the input sequence, resulting in a relative positional encoding scheme which decays with the distance between the tokens. 2.3. Attention in LLMs Attention assigns weights to input tokens based on impor- tance so that the model gives more emphasis to relevant tokens. Attention in transformers 64 calculates query, key, and value mappings for input sequences, where the attention score is obtained by multiplying the",
+        "source": "LLM_IEEE.pdf",
+        "page": 3,
+        "rerank_score": -1.6857953071594238
+      }
+    ],
+    "baseline_time": 0.012546300888061523,
+    "improved_time": 0.16524529457092285
+  },
+  {
+    "query_id": 5,
+    "query": "How does instruction tuning improve model alignment?",
+    "category": "factual",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "of fine-tuning improves zero- shot generalization and downstream task performance. Details on formatting instruction data and its various styles are avail- able in 16, 50, 97. Alignment-tuning: LLMs are prone to generating false, biased, and harmful text. To make them helpful, honest, and harmless, models are aligned using human feedback. Alignment involves asking LLMs to generate unexpected responses and then updat- ing their parameters to avoid such responses 20, 21, 98. It ensures LLMs operate according",
+        "source": "LLM_IEEE.pdf",
+        "page": 6
+      },
+      {
+        "rank": 2,
+        "content": "tasks. This is an important property because its prohibitively expensive to have humans supervise models on every task they perform. More research is needed to study how well this generalization scales with increased capabilities; see Christiano et al. (2021) for recent research in this direction. 3. We were able to mitigate most of the performance degradations introduced by our \ufb01ne-tuning. If this was not the case, these performance degradations would constitute an alignment taxan additional cost for",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 16
+      },
+      {
+        "rank": 3,
+        "content": "Figure 10: This example illustrates the PanGu- P architecture, as depicted in the image sourced from 92. 3.2.1. Instruction-Tuning with Manually Created Datasets Numerous hand-crafted instruction-tuning datasets with different design choices are proposed in the literature to instruction-tune LLMs. The performance of fine-tuned LLMs depends on multiple factors, such as dataset, instruction diver- sity, prompting templates, model size, and training objectives. Keeping this in view, diverse fine-tuned models",
+        "source": "LLM_IEEE.pdf",
+        "page": 15
+      },
+      {
+        "rank": 4,
+        "content": "A decoder-only model that has been aligned on 98 synthetic data and only 2 manually annotated data. Utilizing synthetic data at a large proportion improves the model performance significantly. The paper suggested intro- ducing alignment data with a smaller subset of previously seen data during the late stage of the model pre-training, enabling the smooth transition from the pre-trained stage to the final train- ing stage. To train better instruction-following models, weaker models are trained into stronger",
+        "source": "LLM_IEEE.pdf",
+        "page": 9
+      },
+      {
+        "rank": 5,
+        "content": "the real world with customers.10 This enables an important feedback loop on the techniques effectiveness and limitations. 5.2 Who are we aligning to? When aligning language models with human intentions, their end behavior is a function of the underlying model (and its training data), the \ufb01ne-tuning data, and the alignment method used. In this section, we describe a number of factors that in\ufb02uence the \ufb01ne-tuning data speci\ufb01cally, to ultimately determine what and who were aligning to. We then consider areas",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 17
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "of fine-tuning improves zero- shot generalization and downstream task performance. Details on formatting instruction data and its various styles are avail- able in 16, 50, 97. Alignment-tuning: LLMs are prone to generating false, biased, and harmful text. To make them helpful, honest, and harmless, models are aligned using human feedback. Alignment involves asking LLMs to generate unexpected responses and then updat- ing their parameters to avoid such responses 20, 21, 98. It ensures LLMs operate according",
+        "source": "LLM_IEEE.pdf",
+        "page": 6,
+        "rerank_score": 7.02207088470459
+      },
+      {
+        "rank": 2,
+        "content": "A decoder-only model that has been aligned on 98 synthetic data and only 2 manually annotated data. Utilizing synthetic data at a large proportion improves the model performance significantly. The paper suggested intro- ducing alignment data with a smaller subset of previously seen data during the late stage of the model pre-training, enabling the smooth transition from the pre-trained stage to the final train- ing stage. To train better instruction-following models, weaker models are trained into stronger",
+        "source": "LLM_IEEE.pdf",
+        "page": 9,
+        "rerank_score": 3.23380970954895
+      },
+      {
+        "rank": 3,
+        "content": "the real world with customers.10 This enables an important feedback loop on the techniques effectiveness and limitations. 5.2 Who are we aligning to? When aligning language models with human intentions, their end behavior is a function of the underlying model (and its training data), the \ufb01ne-tuning data, and the alignment method used. In this section, we describe a number of factors that in\ufb02uence the \ufb01ne-tuning data speci\ufb01cally, to ultimately determine what and who were aligning to. We then consider areas",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 17,
+        "rerank_score": 0.8530199527740479
+      },
+      {
+        "rank": 4,
+        "content": "Figure 10: This example illustrates the PanGu- P architecture, as depicted in the image sourced from 92. 3.2.1. Instruction-Tuning with Manually Created Datasets Numerous hand-crafted instruction-tuning datasets with different design choices are proposed in the literature to instruction-tune LLMs. The performance of fine-tuned LLMs depends on multiple factors, such as dataset, instruction diver- sity, prompting templates, model size, and training objectives. Keeping this in view, diverse fine-tuned models",
+        "source": "LLM_IEEE.pdf",
+        "page": 15,
+        "rerank_score": 0.4451516568660736
+      },
+      {
+        "rank": 5,
+        "content": "tasks. This is an important property because its prohibitively expensive to have humans supervise models on every task they perform. More research is needed to study how well this generalization scales with increased capabilities; see Christiano et al. (2021) for recent research in this direction. 3. We were able to mitigate most of the performance degradations introduced by our \ufb01ne-tuning. If this was not the case, these performance degradations would constitute an alignment taxan additional cost for",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 16,
+        "rerank_score": -1.0989468097686768
+      }
+    ],
+    "baseline_time": 0.02065277099609375,
+    "improved_time": 0.16502070426940918
+  },
+  {
+    "query_id": 6,
+    "query": "Compare the performance of BERT and RoBERTa on GLUE benchmarks",
+    "category": "comparative",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "server ( https:gluebenchmark.comleaderboard). The number below each task denotes the number of training examples. The Average column is slightly different than the of\ufb01cial GLUE score, since we exclude the problematic WNLI set. 8 BERT and OpenAI GPT are single- model, single task. F1 scores are reported for QQP and MRPC, Spearman correlations are reported for STS-B, and accuracy scores are reported for the other tasks. We exclude entries that use BERT as one of their components. We use a batch size of 32",
+        "source": "bert_pretraining.pdf",
+        "page": 5
+      },
+      {
+        "rank": 2,
+        "content": "GB, that is, an order of magnitudemore than the original.After training, the resulting model was tested against three common benchmarks measuring natural textunderstanding-GLUE83,SQuAD67,andRACE33.Onallthesetasks,theauthorsreceivedanimprovementin the initial indicators, which allows us to concludethat the BERT model is undertrained.In the course of training, some modifications of the original method were analyzedandfactor analysis oftheir influence on the overall performance of themodel on the three",
+        "source": "BERTreviewKoroteev.pdf",
+        "page": 10
+      },
+      {
+        "rank": 3,
+        "content": "reported GLUE task, MNLI, BERT obtains a 4.6 absolute accuracy improvement. On the of\ufb01cial GLUE leaderboard10, BERTLARGE obtains a score of 80.5, compared to OpenAI GPT, which obtains 72.8 as of the date of writing. We \ufb01nd that BERT LARGE signi\ufb01cantly outper- forms BERTBASE across all tasks, especially those with very little training data. The effect of model size is explored more thoroughly in Section 5.2. 4.2 SQuAD v1.1 The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowd-",
+        "source": "bert_pretraining.pdf",
+        "page": 5
+      },
+      {
+        "rank": 4,
+        "content": "a large one with 24 layers and 1024coordinates (340millionparameters).BERTusestextembeddingsdescribedin2016torepresentaninputsequence85. Asequenceisanarbitrarysetofcontiguoustexttokens.Forexample,themodelusesthesamerepresentationsfor one sentence and for a pair, which allows BERTto be used for a wide range of tasks.Using the describedprocess of additional trainingfor a specific task, BERTwas testedonseveral standarddatasets to compare its performance with other published models. So, on the GLUE test",
+        "source": "BERTreviewKoroteev.pdf",
+        "page": 1
+      },
+      {
+        "rank": 5,
+        "content": "to create cutting-edge models for various tasks like question answering and language inference, eliminating the need for extensive task-specific modifications. BERT is both conceptually straightforward and remarkably effective, achieving state-of-the-art results on eleven different natural language processing tasks. Notable accomplishments include raising the GLUE score to 80.5 (an impressive 7.7 absolute improvement), boosting MultiNLI accuracy to 86.7 (a 4.6 absolute improvement), and significantly",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 13
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "reported GLUE task, MNLI, BERT obtains a 4.6 absolute accuracy improvement. On the of\ufb01cial GLUE leaderboard10, BERTLARGE obtains a score of 80.5, compared to OpenAI GPT, which obtains 72.8 as of the date of writing. We \ufb01nd that BERT LARGE signi\ufb01cantly outper- forms BERTBASE across all tasks, especially those with very little training data. The effect of model size is explored more thoroughly in Section 5.2. 4.2 SQuAD v1.1 The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowd-",
+        "source": "bert_pretraining.pdf",
+        "page": 5,
+        "rerank_score": 2.6712820529937744
+      },
+      {
+        "rank": 2,
+        "content": "GB, that is, an order of magnitudemore than the original.After training, the resulting model was tested against three common benchmarks measuring natural textunderstanding-GLUE83,SQuAD67,andRACE33.Onallthesetasks,theauthorsreceivedanimprovementin the initial indicators, which allows us to concludethat the BERT model is undertrained.In the course of training, some modifications of the original method were analyzedandfactor analysis oftheir influence on the overall performance of themodel on the three",
+        "source": "BERTreviewKoroteev.pdf",
+        "page": 10,
+        "rerank_score": 2.3638768196105957
+      },
+      {
+        "rank": 3,
+        "content": "a large one with 24 layers and 1024coordinates (340millionparameters).BERTusestextembeddingsdescribedin2016torepresentaninputsequence85. Asequenceisanarbitrarysetofcontiguoustexttokens.Forexample,themodelusesthesamerepresentationsfor one sentence and for a pair, which allows BERTto be used for a wide range of tasks.Using the describedprocess of additional trainingfor a specific task, BERTwas testedonseveral standarddatasets to compare its performance with other published models. So, on the GLUE test",
+        "source": "BERTreviewKoroteev.pdf",
+        "page": 1,
+        "rerank_score": 1.9700720310211182
+      },
+      {
+        "rank": 4,
+        "content": "server ( https:gluebenchmark.comleaderboard). The number below each task denotes the number of training examples. The Average column is slightly different than the of\ufb01cial GLUE score, since we exclude the problematic WNLI set. 8 BERT and OpenAI GPT are single- model, single task. F1 scores are reported for QQP and MRPC, Spearman correlations are reported for STS-B, and accuracy scores are reported for the other tasks. We exclude entries that use BERT as one of their components. We use a batch size of 32",
+        "source": "bert_pretraining.pdf",
+        "page": 5,
+        "rerank_score": -0.03291551023721695
+      },
+      {
+        "rank": 5,
+        "content": "to create cutting-edge models for various tasks like question answering and language inference, eliminating the need for extensive task-specific modifications. BERT is both conceptually straightforward and remarkably effective, achieving state-of-the-art results on eleven different natural language processing tasks. Notable accomplishments include raising the GLUE score to 80.5 (an impressive 7.7 absolute improvement), boosting MultiNLI accuracy to 86.7 (a 4.6 absolute improvement), and significantly",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 13,
+        "rerank_score": -0.6190900802612305
+      }
+    ],
+    "baseline_time": 0.021839141845703125,
+    "improved_time": 0.19158315658569336
+  },
+  {
+    "query_id": 7,
+    "query": "What are the differences between encoder-only and decoder-only models?",
+    "category": "comparative",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "famous for smaller models such as Bert 7, RoBERTa 299, etc., whereas LLMs are either decoder-only 6, 118, 13 or encoder-decoder 10, 11, 122. While decoder-only models are good at NLG tasks, various LLMs, PaLM 15, OPT 14, GPT-3 6, BLOOM 13, LLaMA 156, are decoder-only models with significant per- formance gains on both NLU and NLG tasks. In contradic- tion to this, T5 10 and UL2 125 identify encoder-decoder models out-performing decoder-only models. In another study, PaLM 15 finds increasing the size of",
+        "source": "LLM_IEEE.pdf",
+        "page": 23
+      },
+      {
+        "rank": 2,
+        "content": "The encoder is part of the neural network that processes the input text and generates a series of hidden data. Then, it uses a series of self-attention layers, which we can think of as voodoo magic, to make several hidden states that describe the input text at different levels of abstraction. In the transformer, the encoder is used in more than one layer. This section is depicted in Figure 4C comprehensively. 4.4 Outputs (shifted right) During the training process, the decoder acquires the ability to",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 6
+      },
+      {
+        "rank": 3,
+        "content": "and outperforms base- lines. Instruction fine-tuning has also been shown to improve zero-shot generalization to unseen tasks. Another model, Flan- PaLM 16, unlocks zero-shot reasoning with CoT training. 3.8.5. Encoder vs Decoder vs Encoder-Decoder Traditionally, these architectures perform well for di fferent tasks, for example, encoder-only for NLU tasks, decoder-only for NLG, and encoder-decoder for sequence2sequence model- ing. Encoder-only models are famous for smaller models such as Bert 7, RoBERTa",
+        "source": "LLM_IEEE.pdf",
+        "page": 23
+      },
+      {
+        "rank": 4,
+        "content": "study, PaLM 15 finds increasing the size of decoder-only models can reduce the performance gap between decoder-only and encoder-decoder architectures. Although decoder-only architectures have become a trend for LLMs, many recently proposed approaches 125, 122 use mode-switching tokens in text with encoder-decoder architec- tures to enable task-specific modes. Similarly, CodeT5  34 uses an encoder-decoder architecture with multiple training ob- jectives for different tasks, activating the encoder, decoder,",
+        "source": "LLM_IEEE.pdf",
+        "page": 23
+      },
+      {
+        "rank": 5,
+        "content": "different tasks, activating the encoder, decoder, or both according to the tasks. These variations in architecture and training objectives allow a model to perform well in differ- ent settings. Because of this dynamic configuration, the future of LLMs can be attributed to encoder-decoder architectures. 4. Model Configurations We provide different statistics of pre-trained and instruction- tuned models in this section. This includes information such as publication venue, license type, model creators, steps",
+        "source": "LLM_IEEE.pdf",
+        "page": 23
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "famous for smaller models such as Bert 7, RoBERTa 299, etc., whereas LLMs are either decoder-only 6, 118, 13 or encoder-decoder 10, 11, 122. While decoder-only models are good at NLG tasks, various LLMs, PaLM 15, OPT 14, GPT-3 6, BLOOM 13, LLaMA 156, are decoder-only models with significant per- formance gains on both NLU and NLG tasks. In contradic- tion to this, T5 10 and UL2 125 identify encoder-decoder models out-performing decoder-only models. In another study, PaLM 15 finds increasing the size of",
+        "source": "LLM_IEEE.pdf",
+        "page": 23,
+        "rerank_score": 8.300653457641602
+      },
+      {
+        "rank": 2,
+        "content": "and outperforms base- lines. Instruction fine-tuning has also been shown to improve zero-shot generalization to unseen tasks. Another model, Flan- PaLM 16, unlocks zero-shot reasoning with CoT training. 3.8.5. Encoder vs Decoder vs Encoder-Decoder Traditionally, these architectures perform well for di fferent tasks, for example, encoder-only for NLU tasks, decoder-only for NLG, and encoder-decoder for sequence2sequence model- ing. Encoder-only models are famous for smaller models such as Bert 7, RoBERTa",
+        "source": "LLM_IEEE.pdf",
+        "page": 23,
+        "rerank_score": 6.56625509262085
+      },
+      {
+        "rank": 3,
+        "content": "study, PaLM 15 finds increasing the size of decoder-only models can reduce the performance gap between decoder-only and encoder-decoder architectures. Although decoder-only architectures have become a trend for LLMs, many recently proposed approaches 125, 122 use mode-switching tokens in text with encoder-decoder architec- tures to enable task-specific modes. Similarly, CodeT5  34 uses an encoder-decoder architecture with multiple training ob- jectives for different tasks, activating the encoder, decoder,",
+        "source": "LLM_IEEE.pdf",
+        "page": 23,
+        "rerank_score": 6.292208671569824
+      },
+      {
+        "rank": 4,
+        "content": "different tasks, activating the encoder, decoder, or both according to the tasks. These variations in architecture and training objectives allow a model to perform well in differ- ent settings. Because of this dynamic configuration, the future of LLMs can be attributed to encoder-decoder architectures. 4. Model Configurations We provide different statistics of pre-trained and instruction- tuned models in this section. This includes information such as publication venue, license type, model creators, steps",
+        "source": "LLM_IEEE.pdf",
+        "page": 23,
+        "rerank_score": 2.7760262489318848
+      },
+      {
+        "rank": 5,
+        "content": "The encoder is part of the neural network that processes the input text and generates a series of hidden data. Then, it uses a series of self-attention layers, which we can think of as voodoo magic, to make several hidden states that describe the input text at different levels of abstraction. In the transformer, the encoder is used in more than one layer. This section is depicted in Figure 4C comprehensively. 4.4 Outputs (shifted right) During the training process, the decoder acquires the ability to",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 6,
+        "rerank_score": 1.2472566366195679
+      }
+    ],
+    "baseline_time": 0.0294492244720459,
+    "improved_time": 0.1979527473449707
+  },
+  {
+    "query_id": 8,
+    "query": "How do different attention patterns affect model performance?",
+    "category": "comparative",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "in the previous section, but no checkpoint averaging. We present these results in Table 3. In Table 3 rows (A), we vary the number of attention heads and the attention key and value dimensions, keeping the amount of computation constant, as described in Section 3.2.2. While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads. In Table 3 rows (B), we observe that reducing the attention key size dk hurts model quality. This suggests that determining",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 8
+      },
+      {
+        "rank": 2,
+        "content": "tasks, with performance, computational resources, and task requirements playing a central role. The number of attention heads also exhibits variation across different models. GPT-1 is equipped with a total of 12 attention heads, whilst GPT-4 boasts a much larger number of attention heads, ranging from 120 to 150 within its model. The additional number of attention heads in the LLM enables the model to concurrently attend to several segments of the input sequence, hence expediting the models training",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 11
+      },
+      {
+        "rank": 3,
+        "content": "from our models and present and discuss examples in the appendix. Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences. 5 Training This section describes the training regime for our models. 5.1 Training Data and Batching We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs. Sentences were encoded using byte-pair encoding  3, which",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 6
+      },
+      {
+        "rank": 4,
+        "content": "long-distance dependencies in the encoder self-attention in layer 5 of 6. Many of the attention heads attend to a distant dependency of the verb making, completing the phrase making...more difficult. Attentions here shown only for the word making. Different colors represent different heads. Best viewed in color. 13",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 12
+      },
+      {
+        "rank": 5,
+        "content": "Multi-Head Attention Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively. On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding dv-dimensional 4To illustrate why the dot products get large, assume that the components of q and k",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 3
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "tasks, with performance, computational resources, and task requirements playing a central role. The number of attention heads also exhibits variation across different models. GPT-1 is equipped with a total of 12 attention heads, whilst GPT-4 boasts a much larger number of attention heads, ranging from 120 to 150 within its model. The additional number of attention heads in the LLM enables the model to concurrently attend to several segments of the input sequence, hence expediting the models training",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 11,
+        "rerank_score": 3.9325921535491943
+      },
+      {
+        "rank": 2,
+        "content": "in the previous section, but no checkpoint averaging. We present these results in Table 3. In Table 3 rows (A), we vary the number of attention heads and the attention key and value dimensions, keeping the amount of computation constant, as described in Section 3.2.2. While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads. In Table 3 rows (B), we observe that reducing the attention key size dk hurts model quality. This suggests that determining",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 8,
+        "rerank_score": 1.3252949714660645
+      },
+      {
+        "rank": 3,
+        "content": "from our models and present and discuss examples in the appendix. Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences. 5 Training This section describes the training regime for our models. 5.1 Training Data and Batching We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sentence pairs. Sentences were encoded using byte-pair encoding  3, which",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 6,
+        "rerank_score": -1.4740605354309082
+      },
+      {
+        "rank": 4,
+        "content": "Multi-Head Attention Instead of performing a single attention function with dmodel-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively. On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding dv-dimensional 4To illustrate why the dot products get large, assume that the components of q and k",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 3,
+        "rerank_score": -2.865542411804199
+      },
+      {
+        "rank": 5,
+        "content": "long-distance dependencies in the encoder self-attention in layer 5 of 6. Many of the attention heads attend to a distant dependency of the verb making, completing the phrase making...more difficult. Attentions here shown only for the word making. Different colors represent different heads. Best viewed in color. 13",
+        "source": "transformer_attention_is_all_you_need.pdf",
+        "page": 12,
+        "rerank_score": -7.834066390991211
+      }
+    ],
+    "baseline_time": 0.021464824676513672,
+    "improved_time": 0.1681065559387207
+  },
+  {
+    "query_id": 9,
+    "query": "Compare constitutional AI with RLHF approaches",
+    "category": "comparative",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "honest, and ethical responses to the queries, and fine-tuning using the newly created dataset. Constitutional AI 173 replaces human feedback in RLHF with AI, calling it RL from AI feedback (RLAIF). AlpacaFarm 174 designs prompts to imitate human feedback using LLMs APIs. Oppo- site to constitutional AI, AlpacaFarm injects noise in feedback to replicate human mistakes. Self-Align 98 prompts the LLM with ICL examples, instructing the LLM about what the response should contain to be considered useful and",
+        "source": "LLM_IEEE.pdf",
+        "page": 16
+      },
+      {
+        "rank": 2,
+        "content": "J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al., Constitutional ai: Harm- lessness from ai feedback, arXiv preprint arXiv:2212.08073 (2022). 17 174 Y . Dubois, X. Li, R. Taori, T. Zhang, I. Gulrajani, J. Ba, C. Guestrin, P. Liang, T. B. Hashimoto, Alpacafarm: A simulation frame- work for methods that learn from human feedback, arXiv preprint arXiv:2305.14387 (2023). 17 175 C. Si, Z. Gan, Z. Yang, S. Wang, J. Wang, J. Boyd-Graber, L. Wang, Prompting gpt-3 to be reliable, arXiv",
+        "source": "LLM_IEEE.pdf",
+        "page": 38
+      },
+      {
+        "rank": 3,
+        "content": "constitute an alignment taxan additional cost for aligning the model. Any technique with a high tax might not see adoption. To avoid incentives for future highly capable AI systems to remain unaligned with human intent, there is a need for alignment techniques that have low alignment tax. To this end, our results are good news for RLHF as a low-tax alignment technique. 4. Weve validated alignment techniques from research in the real world. Alignment research has historically been rather abstract, focusing",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 16
+      },
+      {
+        "rank": 4,
+        "content": "to generate examples that models cannot correctly classify. HumanEval 141: A dataset for evaluating the problem- solving ability of AI models, which includes a diverse set of tasks that require various cognitive abilities, making it a com- prehensive tool for assessing general intelligence in AI. StrategyQA 349: A question-answering dataset that re- quires reasoning over multiple pieces of evidence to evaluate the strategic reasoning ability of AI models, pushing the bound- aries of what machines can",
+        "source": "LLM_IEEE.pdf",
+        "page": 30
+      },
+      {
+        "rank": 5,
+        "content": "building block in several proposals to align superhuman systems (Leike et al., 2018; Irving et al., 2018; Christiano et al., 2018). For example, RLHF was a central method in recent work on summarizing books, a task that exhibits some of the dif\ufb01culties of aligning superhuman AI systems as it is dif\ufb01cult for humans to evaluate directly (Wu et al., 2021). From this work, we can draw lessons for alignment research more generally: 1. The cost of increasing model alignment is modest relative to pretraining. The",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 16
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "honest, and ethical responses to the queries, and fine-tuning using the newly created dataset. Constitutional AI 173 replaces human feedback in RLHF with AI, calling it RL from AI feedback (RLAIF). AlpacaFarm 174 designs prompts to imitate human feedback using LLMs APIs. Oppo- site to constitutional AI, AlpacaFarm injects noise in feedback to replicate human mistakes. Self-Align 98 prompts the LLM with ICL examples, instructing the LLM about what the response should contain to be considered useful and",
+        "source": "LLM_IEEE.pdf",
+        "page": 16,
+        "rerank_score": 5.3499603271484375
+      },
+      {
+        "rank": 2,
+        "content": "building block in several proposals to align superhuman systems (Leike et al., 2018; Irving et al., 2018; Christiano et al., 2018). For example, RLHF was a central method in recent work on summarizing books, a task that exhibits some of the dif\ufb01culties of aligning superhuman AI systems as it is dif\ufb01cult for humans to evaluate directly (Wu et al., 2021). From this work, we can draw lessons for alignment research more generally: 1. The cost of increasing model alignment is modest relative to pretraining. The",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 16,
+        "rerank_score": -0.5322952270507812
+      },
+      {
+        "rank": 3,
+        "content": "constitute an alignment taxan additional cost for aligning the model. Any technique with a high tax might not see adoption. To avoid incentives for future highly capable AI systems to remain unaligned with human intent, there is a need for alignment techniques that have low alignment tax. To this end, our results are good news for RLHF as a low-tax alignment technique. 4. Weve validated alignment techniques from research in the real world. Alignment research has historically been rather abstract, focusing",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 16,
+        "rerank_score": -2.084937810897827
+      },
+      {
+        "rank": 4,
+        "content": "J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, et al., Constitutional ai: Harm- lessness from ai feedback, arXiv preprint arXiv:2212.08073 (2022). 17 174 Y . Dubois, X. Li, R. Taori, T. Zhang, I. Gulrajani, J. Ba, C. Guestrin, P. Liang, T. B. Hashimoto, Alpacafarm: A simulation frame- work for methods that learn from human feedback, arXiv preprint arXiv:2305.14387 (2023). 17 175 C. Si, Z. Gan, Z. Yang, S. Wang, J. Wang, J. Boyd-Graber, L. Wang, Prompting gpt-3 to be reliable, arXiv",
+        "source": "LLM_IEEE.pdf",
+        "page": 38,
+        "rerank_score": -2.2335307598114014
+      },
+      {
+        "rank": 5,
+        "content": "to generate examples that models cannot correctly classify. HumanEval 141: A dataset for evaluating the problem- solving ability of AI models, which includes a diverse set of tasks that require various cognitive abilities, making it a com- prehensive tool for assessing general intelligence in AI. StrategyQA 349: A question-answering dataset that re- quires reasoning over multiple pieces of evidence to evaluate the strategic reasoning ability of AI models, pushing the bound- aries of what machines can",
+        "source": "LLM_IEEE.pdf",
+        "page": 30,
+        "rerank_score": -11.070963859558105
+      }
+    ],
+    "baseline_time": 0.02057194709777832,
+    "improved_time": 0.22633767127990723
+  },
+  {
+    "query_id": 10,
+    "query": "What optimization techniques are used for training large language models?",
+    "category": "technical",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "application of large language models. Volume 12 Issue 4 (2023) ISSN: 2167-1907 www.JSR.orghs 2",
+        "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf",
+        "page": 1
+      },
+      {
+        "rank": 2,
+        "content": "can, G. B. Van Den Driessche, J.-B. Lespiau, B. Damoc, A. Clarket al., Improving language models by retrieving from trillions of tokens, in International conference on machine learning . PMLR, 2022, pp. 22062240. 6 L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray et al. , Training language models to follow instructions with human feedback, Advances in neural information processing systems , vol. 35, pp. 27 73027 744, 2022. 7 X. Ma, Y . Gong, P. He,",
+        "source": "RAG_IEEE.pdf",
+        "page": 16
+      },
+      {
+        "rank": 3,
+        "content": "target tasks. 3 Framework Our training procedure consists of two stages. The \ufb01rst stage is learning a high-capacity language model on a large corpus of text. This is followed by a \ufb01ne-tuning stage, where we adapt the model to a discriminative task with labeled data. 3.1 Unsupervised pre-training Given an unsupervised corpus of tokens U u1,...,u n, we use a standard language modeling objective to maximize the following likelihood: L1(U)   i log P(uiuik,...,u i1; \u0398) (1) where kis the size of the context",
+        "source": "language_understanding_paper.pdf",
+        "page": 2
+      },
+      {
+        "rank": 4,
+        "content": "categorizes Large Language Models into two main branches: those based on pre-trained models and those based on APIs. 13",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 12
+      },
+      {
+        "rank": 5,
+        "content": "Towards reasoning in large language models: A survey, arXiv preprint arXiv:2212.10403 (2022). 2, 7, 18 56 Y . Wang, W. Zhong, L. Li, F. Mi, X. Zeng, W. Huang, L. Shang, X. Jiang, Q. Liu, Aligning large language models with human: A survey, arXiv preprint arXiv:2307.12966 (2023). 2 57 X. Zhu, J. Li, Y . Liu, C. Ma, W. Wang, A survey on model compression for large language models, arXiv preprint arXiv:2308.07633 (2023). 2 58 S. Yin, C. Fu, S. Zhao, K. Li, X. Sun, T. Xu, E. Chen, A survey on multi- modal",
+        "source": "LLM_IEEE.pdf",
+        "page": 36
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "target tasks. 3 Framework Our training procedure consists of two stages. The \ufb01rst stage is learning a high-capacity language model on a large corpus of text. This is followed by a \ufb01ne-tuning stage, where we adapt the model to a discriminative task with labeled data. 3.1 Unsupervised pre-training Given an unsupervised corpus of tokens U u1,...,u n, we use a standard language modeling objective to maximize the following likelihood: L1(U)   i log P(uiuik,...,u i1; \u0398) (1) where kis the size of the context",
+        "source": "language_understanding_paper.pdf",
+        "page": 2,
+        "rerank_score": 3.1208386421203613
+      },
+      {
+        "rank": 2,
+        "content": "categorizes Large Language Models into two main branches: those based on pre-trained models and those based on APIs. 13",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 12,
+        "rerank_score": 1.692232608795166
+      },
+      {
+        "rank": 3,
+        "content": "can, G. B. Van Den Driessche, J.-B. Lespiau, B. Damoc, A. Clarket al., Improving language models by retrieving from trillions of tokens, in International conference on machine learning . PMLR, 2022, pp. 22062240. 6 L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray et al. , Training language models to follow instructions with human feedback, Advances in neural information processing systems , vol. 35, pp. 27 73027 744, 2022. 7 X. Ma, Y . Gong, P. He,",
+        "source": "RAG_IEEE.pdf",
+        "page": 16,
+        "rerank_score": 0.6608933210372925
+      },
+      {
+        "rank": 4,
+        "content": "Towards reasoning in large language models: A survey, arXiv preprint arXiv:2212.10403 (2022). 2, 7, 18 56 Y . Wang, W. Zhong, L. Li, F. Mi, X. Zeng, W. Huang, L. Shang, X. Jiang, Q. Liu, Aligning large language models with human: A survey, arXiv preprint arXiv:2307.12966 (2023). 2 57 X. Zhu, J. Li, Y . Liu, C. Ma, W. Wang, A survey on model compression for large language models, arXiv preprint arXiv:2308.07633 (2023). 2 58 S. Yin, C. Fu, S. Zhao, K. Li, X. Sun, T. Xu, E. Chen, A survey on multi- modal",
+        "source": "LLM_IEEE.pdf",
+        "page": 36,
+        "rerank_score": -0.48189806938171387
+      },
+      {
+        "rank": 5,
+        "content": "application of large language models. Volume 12 Issue 4 (2023) ISSN: 2167-1907 www.JSR.orghs 2",
+        "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf",
+        "page": 1,
+        "rerank_score": -1.5961575508117676
+      }
+    ],
+    "baseline_time": 0.019884109497070312,
+    "improved_time": 0.20414090156555176
+  },
+  {
+    "query_id": 11,
+    "query": "How does gradient accumulation help in training with limited memory?",
+    "category": "technical",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "57 James H. Thorne and Andreas Vlachos. Avoiding catastrophic forgetting in mitigating model biases in sentence-pair classi\ufb01cation with elastic weight consolidation. ArXiv, abs2004.14366, 2020. URL https:arxiv.orgabs2004.14366. 58 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, \u0141 ukasz Kaiser, and Illia Polosukhin. Attention is all you need. In I. Guyon, U. V . Luxburg, S. Bengio, H. Wallach, R. Fergus, S. Vishwanathan, and R. Garnett, editors,Advances in Neural",
+        "source": "rag_retrieval_augmented_generation.pdf",
+        "page": 14
+      },
+      {
+        "rank": 2,
+        "content": "happens in the presence of gradient clipping 15. To mitigate this problem, many approaches suggest restarting training from an earlier checkpoint 15, 33, 91, skipping 200-500 earlier data batches at the point of divergence in 15 and re-shu ffling batches in 91. The embedding layer gradient shrink proves to further stabilize the training as its gradient norm is significantly larger than the other layers 33. Another suggestion to improve training stability for larger models is not to use biases in dense and",
+        "source": "LLM_IEEE.pdf",
+        "page": 23
+      },
+      {
+        "rank": 3,
+        "content": "models can typically use a larger batch size, but require a smaller learning rate. We measure the gradient noise scale during training and use it to guide our choice of batch size MKAT18. Table 2.1 shows the parameter settings we used. To train the larger models without running out of memory, we use a mixture of model parallelism within each matrix multiply and model parallelism across the layers of the network. All models were trained on V100 GPUs on part of a high-bandwidth cluster provided by Microsoft.",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 8
+      },
+      {
+        "rank": 4,
+        "content": "a total of 32 examples within the context of each task and performs no gradient updates. 19",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 18
+      },
+      {
+        "rank": 5,
+        "content": "the original learning rate). There is a linear LR warmup over the \ufb01rst 375 million tokens. We also gradually increase the batch size linearly from a small value (32k tokens) to the full value over the \ufb01rst 4-12 billion tokens of training, depending on the model size. Data are sampled without replacement during training (until an epoch boundary is reached) to minimize over\ufb01tting. All models use weight decay of 0.1 to provide a small amount of regularization LH17. During training we always train on sequences",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 42
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "models can typically use a larger batch size, but require a smaller learning rate. We measure the gradient noise scale during training and use it to guide our choice of batch size MKAT18. Table 2.1 shows the parameter settings we used. To train the larger models without running out of memory, we use a mixture of model parallelism within each matrix multiply and model parallelism across the layers of the network. All models were trained on V100 GPUs on part of a high-bandwidth cluster provided by Microsoft.",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 8,
+        "rerank_score": -0.297288179397583
+      },
+      {
+        "rank": 2,
+        "content": "happens in the presence of gradient clipping 15. To mitigate this problem, many approaches suggest restarting training from an earlier checkpoint 15, 33, 91, skipping 200-500 earlier data batches at the point of divergence in 15 and re-shu ffling batches in 91. The embedding layer gradient shrink proves to further stabilize the training as its gradient norm is significantly larger than the other layers 33. Another suggestion to improve training stability for larger models is not to use biases in dense and",
+        "source": "LLM_IEEE.pdf",
+        "page": 23,
+        "rerank_score": -2.2537989616394043
+      },
+      {
+        "rank": 3,
+        "content": "a total of 32 examples within the context of each task and performs no gradient updates. 19",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 18,
+        "rerank_score": -9.352776527404785
+      },
+      {
+        "rank": 4,
+        "content": "the original learning rate). There is a linear LR warmup over the \ufb01rst 375 million tokens. We also gradually increase the batch size linearly from a small value (32k tokens) to the full value over the \ufb01rst 4-12 billion tokens of training, depending on the model size. Data are sampled without replacement during training (until an epoch boundary is reached) to minimize over\ufb01tting. All models use weight decay of 0.1 to provide a small amount of regularization LH17. During training we always train on sequences",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 42,
+        "rerank_score": -10.36573600769043
+      },
+      {
+        "rank": 5,
+        "content": "57 James H. Thorne and Andreas Vlachos. Avoiding catastrophic forgetting in mitigating model biases in sentence-pair classi\ufb01cation with elastic weight consolidation. ArXiv, abs2004.14366, 2020. URL https:arxiv.orgabs2004.14366. 58 Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, \u0141 ukasz Kaiser, and Illia Polosukhin. Attention is all you need. In I. Guyon, U. V . Luxburg, S. Bengio, H. Wallach, R. Fergus, S. Vishwanathan, and R. Garnett, editors,Advances in Neural",
+        "source": "rag_retrieval_augmented_generation.pdf",
+        "page": 14,
+        "rerank_score": -11.208634376525879
+      }
+    ],
+    "baseline_time": 0.02016758918762207,
+    "improved_time": 0.191450834274292
+  },
+  {
+    "query_id": 12,
+    "query": "What are the scaling laws for language model performance?",
+    "category": "technical",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "Several efforts have also systematically studied the effect of scale on language model performance.  KMH20, RRBS19, LWS20, HNA17, \ufb01nd a smooth power-law trend in loss as autoregressive language models are scaled up. This work suggests that this trend largely continues as models continue to scale up (although a slight bending of the curve can perhaps be detected in Figure 3.1), and we also \ufb01nd relatively smooth increases in many (though not all) downstream tasks across 3 orders of magnitude of scaling.",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 38
+      },
+      {
+        "rank": 2,
+        "content": "tasks across 3 orders of magnitude of scaling. Another line of work goes in the opposite direction from scaling, attempting to preserve strong performance in language models that are as small as possible. This approach includes ALBERT  LCG19 as well as general HVD15 and 39",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 38
+      },
+      {
+        "rank": 3,
+        "content": "J. Wu, D. Amodei, Scaling laws for neural language models, arXiv preprint arXiv:2001.08361 (2020). 6 96 J. Ho ffmann, S. Borgeaud, A. Mensch, E. Buchatskaya, T. Cai, E. Rutherford, D. d. L. Casas, L. A. Hendricks, J. Welbl, A. Clark, et al., Training compute-optimal large language models, arXiv preprint arXiv:2203.15556 (2022). 6, 9, 25, 29 97 S. Iyer, X. V . Lin, R. Pasunuru, T. Mihaylov, D. Simig, P. Yu, K. Shuster, T. Wang, Q. Liu, P. S. Koura, et al., Opt-iml: Scaling language model in- struction meta",
+        "source": "LLM_IEEE.pdf",
+        "page": 37
+      },
+      {
+        "rank": 4,
+        "content": "state-of-the-art \ufb01ne-tuned systems, as well as generating high-quality samples and strong qualitative performance at tasks de\ufb01ned on-the-\ufb02y. We documented roughly predictable trends of scaling in performance without using \ufb01ne-tuning. We also discussed the social impacts of this class of model. Despite many limitations and weaknesses, these results suggest that very large language models may be an important ingredient in the development of adaptable, general language systems. Acknowledgements The authors",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 40
+      },
+      {
+        "rank": 5,
+        "content": "C. Deng, H. Ding, K. Dong, Q. Du, Z. Fu, et al., Deepseek llm: Scaling open-source language models with longtermism, arXiv preprint arXiv:2401.02954 (2024). 10, 25 139 DeepSeek-AI, A. Liu, B. Feng, B. Wang, B. Wang, B. Liu, C. Zhao, C. Deng, C. Ruan, D. Dai, D. Guo, D. Yang, D. Chen, D. Ji, E. Li, F. Lin, F. Luo, G. Hao, G. Chen, G. Li, H. Zhang, H. Xu, H. Yang, H. Zhang, H. Ding, H. Xin, H. Gao, H. Li, H. Qu, J. L. Cai, J. Liang, J. Guo, J. Ni, J. Li, J. Chen, J. Yuan, J. Qiu, J. Song, K. Dong, K. Gao, K.",
+        "source": "LLM_IEEE.pdf",
+        "page": 38
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "Several efforts have also systematically studied the effect of scale on language model performance.  KMH20, RRBS19, LWS20, HNA17, \ufb01nd a smooth power-law trend in loss as autoregressive language models are scaled up. This work suggests that this trend largely continues as models continue to scale up (although a slight bending of the curve can perhaps be detected in Figure 3.1), and we also \ufb01nd relatively smooth increases in many (though not all) downstream tasks across 3 orders of magnitude of scaling.",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 38,
+        "rerank_score": 5.942080497741699
+      },
+      {
+        "rank": 2,
+        "content": "J. Wu, D. Amodei, Scaling laws for neural language models, arXiv preprint arXiv:2001.08361 (2020). 6 96 J. Ho ffmann, S. Borgeaud, A. Mensch, E. Buchatskaya, T. Cai, E. Rutherford, D. d. L. Casas, L. A. Hendricks, J. Welbl, A. Clark, et al., Training compute-optimal large language models, arXiv preprint arXiv:2203.15556 (2022). 6, 9, 25, 29 97 S. Iyer, X. V . Lin, R. Pasunuru, T. Mihaylov, D. Simig, P. Yu, K. Shuster, T. Wang, Q. Liu, P. S. Koura, et al., Opt-iml: Scaling language model in- struction meta",
+        "source": "LLM_IEEE.pdf",
+        "page": 37,
+        "rerank_score": 4.90943717956543
+      },
+      {
+        "rank": 3,
+        "content": "tasks across 3 orders of magnitude of scaling. Another line of work goes in the opposite direction from scaling, attempting to preserve strong performance in language models that are as small as possible. This approach includes ALBERT  LCG19 as well as general HVD15 and 39",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 38,
+        "rerank_score": 4.460128307342529
+      },
+      {
+        "rank": 4,
+        "content": "state-of-the-art \ufb01ne-tuned systems, as well as generating high-quality samples and strong qualitative performance at tasks de\ufb01ned on-the-\ufb02y. We documented roughly predictable trends of scaling in performance without using \ufb01ne-tuning. We also discussed the social impacts of this class of model. Despite many limitations and weaknesses, these results suggest that very large language models may be an important ingredient in the development of adaptable, general language systems. Acknowledgements The authors",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 40,
+        "rerank_score": 3.002790689468384
+      },
+      {
+        "rank": 5,
+        "content": "C. Deng, H. Ding, K. Dong, Q. Du, Z. Fu, et al., Deepseek llm: Scaling open-source language models with longtermism, arXiv preprint arXiv:2401.02954 (2024). 10, 25 139 DeepSeek-AI, A. Liu, B. Feng, B. Wang, B. Wang, B. Liu, C. Zhao, C. Deng, C. Ruan, D. Dai, D. Guo, D. Yang, D. Chen, D. Ji, E. Li, F. Lin, F. Luo, G. Hao, G. Chen, G. Li, H. Zhang, H. Xu, H. Yang, H. Zhang, H. Ding, H. Xin, H. Gao, H. Li, H. Qu, J. L. Cai, J. Liang, J. Guo, J. Ni, J. Li, J. Chen, J. Yuan, J. Qiu, J. Song, K. Dong, K. Gao, K.",
+        "source": "LLM_IEEE.pdf",
+        "page": 38,
+        "rerank_score": 0.30188336968421936
+      }
+    ],
+    "baseline_time": 0.02005767822265625,
+    "improved_time": 0.25666093826293945
+  },
+  {
+    "query_id": 13,
+    "query": "How does mixture of experts architecture work in large models?",
+    "category": "technical",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "ing method. The model has bottom layers densely activated and shared across all domains, whereas top layers are sparsely ac- tivated according to the domain. This training style allows for extracting task-specific models and reduces catastrophic forget- ting effects in the case of continual learning. Mixtral8x22b 131: A mixture-of-experts (MoE) model with eight distinct experts routes each token to two experts at each layer and combines the outputs additively. Snowflake Arctic 132: Arctic LLM is a hybrid",
+        "source": "LLM_IEEE.pdf",
+        "page": 9
+      },
+      {
+        "rank": 2,
+        "content": "a non-causal attention mask is shown in Figure 4. Mixture-of-Experts: It is a variant of transformer architecture with parallel independent experts and a router to route tokens to experts. These experts are feed-forward layers after the at- tention block 90. Mixture-of-Experts (MoE) is an e fficient sparse architecture that offers comparable performance to dense models and allows increasing the model size without increas- ing the computational cost by activating only a few experts at a time 91, 92. 2.10.",
+        "source": "LLM_IEEE.pdf",
+        "page": 4
+      },
+      {
+        "rank": 3,
+        "content": "intensive process of training large models from scratch. Volume 12 Issue 4 (2023) ISSN: 2167-1907 www.JSR.orghs 5",
+        "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf",
+        "page": 4
+      },
+      {
+        "rank": 4,
+        "content": "a family of language models using a sparsely activated decoder- only mixture-of-experts (MoE) structure 121, 90. To gain more model capacity while reducing computation, the experts are sparsely activated where only the best two experts are used to process each input token. The largest GLaM model, GLaM (64B64E), is about 7larger than GPT-3 6, while only part of the parameters are activated per input token. The largest GLaM (64B64E) model achieves better overall results as compared to GPT-3 while consuming",
+        "source": "LLM_IEEE.pdf",
+        "page": 8
+      },
+      {
+        "rank": 5,
+        "content": "the train- ing efficient allowing larger batch sizes. Multi-query attention is used in 15, 142. Mixture of Experts: This type of architecture enables eas- ily scaling models to trillions of parameters 92, 91. Only a few experts are activated during the computation making them compute-efficient. The performance of MoE models is better than dense models for the same amount of data and requires less computation during fine-tuning to achieve performance similar to dense models as discussed in 91. MoE",
+        "source": "LLM_IEEE.pdf",
+        "page": 22
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "the train- ing efficient allowing larger batch sizes. Multi-query attention is used in 15, 142. Mixture of Experts: This type of architecture enables eas- ily scaling models to trillions of parameters 92, 91. Only a few experts are activated during the computation making them compute-efficient. The performance of MoE models is better than dense models for the same amount of data and requires less computation during fine-tuning to achieve performance similar to dense models as discussed in 91. MoE",
+        "source": "LLM_IEEE.pdf",
+        "page": 22,
+        "rerank_score": 6.250895023345947
+      },
+      {
+        "rank": 2,
+        "content": "a non-causal attention mask is shown in Figure 4. Mixture-of-Experts: It is a variant of transformer architecture with parallel independent experts and a router to route tokens to experts. These experts are feed-forward layers after the at- tention block 90. Mixture-of-Experts (MoE) is an e fficient sparse architecture that offers comparable performance to dense models and allows increasing the model size without increas- ing the computational cost by activating only a few experts at a time 91, 92. 2.10.",
+        "source": "LLM_IEEE.pdf",
+        "page": 4,
+        "rerank_score": 5.954334735870361
+      },
+      {
+        "rank": 3,
+        "content": "a family of language models using a sparsely activated decoder- only mixture-of-experts (MoE) structure 121, 90. To gain more model capacity while reducing computation, the experts are sparsely activated where only the best two experts are used to process each input token. The largest GLaM model, GLaM (64B64E), is about 7larger than GPT-3 6, while only part of the parameters are activated per input token. The largest GLaM (64B64E) model achieves better overall results as compared to GPT-3 while consuming",
+        "source": "LLM_IEEE.pdf",
+        "page": 8,
+        "rerank_score": 4.407855987548828
+      },
+      {
+        "rank": 4,
+        "content": "ing method. The model has bottom layers densely activated and shared across all domains, whereas top layers are sparsely ac- tivated according to the domain. This training style allows for extracting task-specific models and reduces catastrophic forget- ting effects in the case of continual learning. Mixtral8x22b 131: A mixture-of-experts (MoE) model with eight distinct experts routes each token to two experts at each layer and combines the outputs additively. Snowflake Arctic 132: Arctic LLM is a hybrid",
+        "source": "LLM_IEEE.pdf",
+        "page": 9,
+        "rerank_score": 3.5023868083953857
+      },
+      {
+        "rank": 5,
+        "content": "intensive process of training large models from scratch. Volume 12 Issue 4 (2023) ISSN: 2167-1907 www.JSR.orghs 5",
+        "source": "A_Retrieval-Augmented_Generation_Based_Large_Langu.pdf",
+        "page": 4,
+        "rerank_score": -7.309804916381836
+      }
+    ],
+    "baseline_time": 0.019944190979003906,
+    "improved_time": 0.1676771640777588
+  },
+  {
+    "query_id": 14,
+    "query": "How can retrieval-augmented generation improve factual accuracy?",
+    "category": "application",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K\u00fcttler, Mike Lewis, Wen-tau Yih, Tim Rockt\u00e4schel, Sebastian Riedel, Douwe Kiela Facebook AI Research; University College London; New York University; plewisfb.com Abstract Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when \ufb01ne-tuned on down- stream NLP",
+        "source": "rag_retrieval_augmented_generation.pdf",
+        "page": 0
+      },
+      {
+        "rank": 2,
+        "content": "retrieval augmented generation, arXiv preprint arXiv:2305.06983 , 2023. 25 A. Asai, Z. Wu, Y . Wang, A. Sil, and H. Hajishirzi, Self-rag: Learning to retrieve, generate, and critique through self-reflection, arXiv preprint arXiv:2310.11511 , 2023. 26 Z. Ke, W. Kong, C. Li, M. Zhang, Q. Mei, and M. Bendersky, Bridging the preference gap between retrievers and llms, arXiv preprint arXiv:2401.06954, 2024. 27 X. V . Lin, X. Chen, M. Chen, W. Shi, M. Lomeli, R. James, P. Ro- driguez, J. Kahn, G. Szilvasy, M.",
+        "source": "RAG_IEEE.pdf",
+        "page": 16
+      },
+      {
+        "rank": 3,
+        "content": "information retrieval I. I NTRODUCTION L ARGE language models (LLMs) have achieved remark- able success, though they still face significant limitations, especially in domain-specific or knowledge-intensive tasks 1, notably producing hallucinations 2 when handling queries beyond their training data or requiring current information. To overcome challenges, Retrieval-Augmented Generation (RAG) enhances LLMs by retrieving relevant document chunks from external knowledge base through semantic similarity calcu-",
+        "source": "RAG_IEEE.pdf",
+        "page": 0
+      },
+      {
+        "rank": 4,
+        "content": "Chen, L. Liu, D. Zhao, and R. Yan, Lift yourself up: Retrieval-augmented text generation with self memory, arXiv preprint arXiv:2305.02437 , 2023. 18 S. Wang, Y . Xu, Y . Fang, Y . Liu, S. Sun, R. Xu, C. Zhu, and M. Zeng, Training data is more valuable than you think: A simple and effective method by retrieving from training data, arXiv preprint arXiv:2203.08773, 2022. 19 X. Li, E. Nie, and S. Liang, From classification to generation: Insights into crosslingual retrieval augmented icl, arXiv preprint",
+        "source": "RAG_IEEE.pdf",
+        "page": 16
+      },
+      {
+        "rank": 5,
+        "content": "showcase impres- sive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain- specific information. RAG synergistically merges LLMs",
+        "source": "RAG_IEEE.pdf",
+        "page": 0
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "showcase impres- sive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain- specific information. RAG synergistically merges LLMs",
+        "source": "RAG_IEEE.pdf",
+        "page": 0,
+        "rerank_score": 6.0199456214904785
+      },
+      {
+        "rank": 2,
+        "content": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K\u00fcttler, Mike Lewis, Wen-tau Yih, Tim Rockt\u00e4schel, Sebastian Riedel, Douwe Kiela Facebook AI Research; University College London; New York University; plewisfb.com Abstract Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when \ufb01ne-tuned on down- stream NLP",
+        "source": "rag_retrieval_augmented_generation.pdf",
+        "page": 0,
+        "rerank_score": 3.08880615234375
+      },
+      {
+        "rank": 3,
+        "content": "information retrieval I. I NTRODUCTION L ARGE language models (LLMs) have achieved remark- able success, though they still face significant limitations, especially in domain-specific or knowledge-intensive tasks 1, notably producing hallucinations 2 when handling queries beyond their training data or requiring current information. To overcome challenges, Retrieval-Augmented Generation (RAG) enhances LLMs by retrieving relevant document chunks from external knowledge base through semantic similarity calcu-",
+        "source": "RAG_IEEE.pdf",
+        "page": 0,
+        "rerank_score": 3.056278705596924
+      },
+      {
+        "rank": 4,
+        "content": "retrieval augmented generation, arXiv preprint arXiv:2305.06983 , 2023. 25 A. Asai, Z. Wu, Y . Wang, A. Sil, and H. Hajishirzi, Self-rag: Learning to retrieve, generate, and critique through self-reflection, arXiv preprint arXiv:2310.11511 , 2023. 26 Z. Ke, W. Kong, C. Li, M. Zhang, Q. Mei, and M. Bendersky, Bridging the preference gap between retrievers and llms, arXiv preprint arXiv:2401.06954, 2024. 27 X. V . Lin, X. Chen, M. Chen, W. Shi, M. Lomeli, R. James, P. Ro- driguez, J. Kahn, G. Szilvasy, M.",
+        "source": "RAG_IEEE.pdf",
+        "page": 16,
+        "rerank_score": -0.5361753106117249
+      },
+      {
+        "rank": 5,
+        "content": "Chen, L. Liu, D. Zhao, and R. Yan, Lift yourself up: Retrieval-augmented text generation with self memory, arXiv preprint arXiv:2305.02437 , 2023. 18 S. Wang, Y . Xu, Y . Fang, Y . Liu, S. Sun, R. Xu, C. Zhu, and M. Zeng, Training data is more valuable than you think: A simple and effective method by retrieving from training data, arXiv preprint arXiv:2203.08773, 2022. 19 X. Li, E. Nie, and S. Liang, From classification to generation: Insights into crosslingual retrieval augmented icl, arXiv preprint",
+        "source": "RAG_IEEE.pdf",
+        "page": 16,
+        "rerank_score": -0.7350213527679443
+      }
+    ],
+    "baseline_time": 0.018573999404907227,
+    "improved_time": 0.20919132232666016
+  },
+  {
+    "query_id": 15,
+    "query": "What are the best practices for few-shot prompting?",
+    "category": "application",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "themselves. We asked labelers to write three kinds of prompts:  Plain: We simply ask the labelers to come up with an arbitrary task, while ensuring diversity of tasks.  Few-shot: We ask the labelers to come up with an instruction, and multiple queryresponse pairs for that instruction. For example, the instruction could be Give the sentiment for a tweet, and the queries would be tweets and the responses either Positive or Negative. We can then format these as few-shot prompts like those in Brown et al.",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 25
+      },
+      {
+        "rank": 2,
+        "content": "A good guide on prompt engineering is available at 32. Below, we will discuss various widely used prompt setups. Zero-Shot Prompting: LLMs are zero-shot learners and ca- pable of answering queries never seen before. This style of prompting requires LLMs to answer user questions without see- ing any examples in the prompt. In-context Learning: Also known as few-shot learning, here, multiple input-output demonstration pairs are shown to the model to generate the desired response. This adaptation style is",
+        "source": "LLM_IEEE.pdf",
+        "page": 6
+      },
+      {
+        "rank": 3,
+        "content": "examples and prompts can be found in Appendix G.  Zero-Shot (0S) is the same as one-shot except that no demonstrations are allowed, and the model is only given a natural language instruction describing the task. This method provides maximum convenience, potential for robustness, and avoidance of spurious correlations (unless they occur very broadly across the large corpus of pre-training data), but is also the most challenging setting. In some cases it may even be dif\ufb01cult for humans to understand the",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 6
+      },
+      {
+        "rank": 4,
+        "content": "Section 2.4 discusses the details of how we do few-shot, one-shot, and zero-shot evaluations. 7",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 6
+      },
+      {
+        "rank": 5,
+        "content": "and a desired completion (for example an English sentence and the French translation), and few-shot works by giving K examples of context and completion, and then one \ufb01nal example of context, with the model expected to provide the completion. We typically set Kin the range of 10 to 100 as this is how many examples can \ufb01t in the models context window (nctx  2048). The main advantages of few-shot are a major reduction in the need for task-speci\ufb01c data and reduced potential to learn an overly narrow",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 5
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "A good guide on prompt engineering is available at 32. Below, we will discuss various widely used prompt setups. Zero-Shot Prompting: LLMs are zero-shot learners and ca- pable of answering queries never seen before. This style of prompting requires LLMs to answer user questions without see- ing any examples in the prompt. In-context Learning: Also known as few-shot learning, here, multiple input-output demonstration pairs are shown to the model to generate the desired response. This adaptation style is",
+        "source": "LLM_IEEE.pdf",
+        "page": 6,
+        "rerank_score": 2.696807622909546
+      },
+      {
+        "rank": 2,
+        "content": "themselves. We asked labelers to write three kinds of prompts:  Plain: We simply ask the labelers to come up with an arbitrary task, while ensuring diversity of tasks.  Few-shot: We ask the labelers to come up with an instruction, and multiple queryresponse pairs for that instruction. For example, the instruction could be Give the sentiment for a tweet, and the queries would be tweets and the responses either Positive or Negative. We can then format these as few-shot prompts like those in Brown et al.",
+        "source": "instructgpt_training_language_models.pdf",
+        "page": 25,
+        "rerank_score": 1.3565800189971924
+      },
+      {
+        "rank": 3,
+        "content": "and a desired completion (for example an English sentence and the French translation), and few-shot works by giving K examples of context and completion, and then one \ufb01nal example of context, with the model expected to provide the completion. We typically set Kin the range of 10 to 100 as this is how many examples can \ufb01t in the models context window (nctx  2048). The main advantages of few-shot are a major reduction in the need for task-speci\ufb01c data and reduced potential to learn an overly narrow",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 5,
+        "rerank_score": -2.252297878265381
+      },
+      {
+        "rank": 4,
+        "content": "examples and prompts can be found in Appendix G.  Zero-Shot (0S) is the same as one-shot except that no demonstrations are allowed, and the model is only given a natural language instruction describing the task. This method provides maximum convenience, potential for robustness, and avoidance of spurious correlations (unless they occur very broadly across the large corpus of pre-training data), but is also the most challenging setting. In some cases it may even be dif\ufb01cult for humans to understand the",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 6,
+        "rerank_score": -2.533979654312134
+      },
+      {
+        "rank": 5,
+        "content": "Section 2.4 discusses the details of how we do few-shot, one-shot, and zero-shot evaluations. 7",
+        "source": "gpt3_language_models_few_shot.pdf",
+        "page": 6,
+        "rerank_score": -4.22125244140625
+      }
+    ],
+    "baseline_time": 0.01847219467163086,
+    "improved_time": 0.12704920768737793
+  },
+  {
+    "query_id": 16,
+    "query": "How do chain-of-thought prompts enhance reasoning capabilities?",
+    "category": "application",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "tasks many methods 16, 97 train them on reasoning datasets. We discuss various prompting techniques for reasoning below. Chain-of-Thought (CoT): A special case of prompting where demonstrations contain reasoning information aggregated with inputs and outputs so that the model generates outcomes with step-by-step reasoning. More details on CoT prompts are avail- able in 55, 103, 101. Self-Consistency: Improves CoT performance by generat- ing multiple responses and selecting the most frequent an- swer 104.",
+        "source": "LLM_IEEE.pdf",
+        "page": 6
+      },
+      {
+        "rank": 2,
+        "content": "briefly discussed below. Planning and Reasoning: Completing a complex task requires human-like logical thinking, planning necessary steps, and reasoning current and future directions. Prompting methods like chain-of-thoughts 103, tree-of-thoughts 105, and self- consistency 104 are central to agents, eliciting LLMs to rea- son its actions and choose among di fferent paths for task com- pletion. When LLMs are prompted with a task description and a sequence of actions, they can accurately generate plan ac-",
+        "source": "LLM_IEEE.pdf",
+        "page": 19
+      },
+      {
+        "rank": 3,
+        "content": "language models via chain-of-thought fine-tuning, arXiv preprint arXiv:2305.14045 (2023). 7, 16 102 Q. Liu, F. Zhou, Z. Jiang, L. Dou, M. Lin, From zero to hero: Exam- ining the power of symbolic tasks in instruction tuning, arXiv preprint arXiv:2304.07995 (2023). 7, 16 103 J. Wei, X. Wang, D. Schuurmans, M. Bosma, F. Xia, E. Chi, Q. V . Le, D. Zhou, et al., Chain-of-thought prompting elicits reasoning in large language models, Advances in Neural Information Processing Systems 35 (2022) 2482424837. 7, 20,",
+        "source": "LLM_IEEE.pdf",
+        "page": 37
+      },
+      {
+        "rank": 4,
+        "content": "and selecting the most frequent an- swer 104. Tree-of-Thought (ToT): Explores multiple reasoning paths with possibilities to look ahead and backtrack for problem- solving 105. Single-Turn Instructions: In this prompting setup, LLMs are queried only once with all the relevant information in the prompt. LLMs generate responses by understanding the con- text either in a zero-shot or few-shot setting. Multi-Turn Instructions: Solving a complex task requires mul- tiple interactions with LLMs, where feedback and",
+        "source": "LLM_IEEE.pdf",
+        "page": 6
+      },
+      {
+        "rank": 5,
+        "content": "of LLMs significant role in shaping the landscape of AI-driven language processing and problem-solving. Huang et al. 17 presented a study on reasoning in large Language models that comprehensively summarizes the current state of LLM reasoning capabilities. It examines various aspects of reasoning in LLMs, such as techniques to enhance and extract reasoning abilities, methodologies and criteria for assessing these abilities, insights from prior research, and suggestions for future directions. The primary",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 2
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "tasks many methods 16, 97 train them on reasoning datasets. We discuss various prompting techniques for reasoning below. Chain-of-Thought (CoT): A special case of prompting where demonstrations contain reasoning information aggregated with inputs and outputs so that the model generates outcomes with step-by-step reasoning. More details on CoT prompts are avail- able in 55, 103, 101. Self-Consistency: Improves CoT performance by generat- ing multiple responses and selecting the most frequent an- swer 104.",
+        "source": "LLM_IEEE.pdf",
+        "page": 6,
+        "rerank_score": 5.929161071777344
+      },
+      {
+        "rank": 2,
+        "content": "briefly discussed below. Planning and Reasoning: Completing a complex task requires human-like logical thinking, planning necessary steps, and reasoning current and future directions. Prompting methods like chain-of-thoughts 103, tree-of-thoughts 105, and self- consistency 104 are central to agents, eliciting LLMs to rea- son its actions and choose among di fferent paths for task com- pletion. When LLMs are prompted with a task description and a sequence of actions, they can accurately generate plan ac-",
+        "source": "LLM_IEEE.pdf",
+        "page": 19,
+        "rerank_score": 2.3730669021606445
+      },
+      {
+        "rank": 3,
+        "content": "and selecting the most frequent an- swer 104. Tree-of-Thought (ToT): Explores multiple reasoning paths with possibilities to look ahead and backtrack for problem- solving 105. Single-Turn Instructions: In this prompting setup, LLMs are queried only once with all the relevant information in the prompt. LLMs generate responses by understanding the con- text either in a zero-shot or few-shot setting. Multi-Turn Instructions: Solving a complex task requires mul- tiple interactions with LLMs, where feedback and",
+        "source": "LLM_IEEE.pdf",
+        "page": 6,
+        "rerank_score": 0.9449377059936523
+      },
+      {
+        "rank": 4,
+        "content": "language models via chain-of-thought fine-tuning, arXiv preprint arXiv:2305.14045 (2023). 7, 16 102 Q. Liu, F. Zhou, Z. Jiang, L. Dou, M. Lin, From zero to hero: Exam- ining the power of symbolic tasks in instruction tuning, arXiv preprint arXiv:2304.07995 (2023). 7, 16 103 J. Wei, X. Wang, D. Schuurmans, M. Bosma, F. Xia, E. Chi, Q. V . Le, D. Zhou, et al., Chain-of-thought prompting elicits reasoning in large language models, Advances in Neural Information Processing Systems 35 (2022) 2482424837. 7, 20,",
+        "source": "LLM_IEEE.pdf",
+        "page": 37,
+        "rerank_score": 0.5873745679855347
+      },
+      {
+        "rank": 5,
+        "content": "of LLMs significant role in shaping the landscape of AI-driven language processing and problem-solving. Huang et al. 17 presented a study on reasoning in large Language models that comprehensively summarizes the current state of LLM reasoning capabilities. It examines various aspects of reasoning in LLMs, such as techniques to enhance and extract reasoning abilities, methodologies and criteria for assessing these abilities, insights from prior research, and suggestions for future directions. The primary",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 2,
+        "rerank_score": -1.8529280424118042
+      }
+    ],
+    "baseline_time": 0.021474361419677734,
+    "improved_time": 0.1964888572692871
+  },
+  {
+    "query_id": 17,
+    "query": "What evaluation metrics are most reliable for LLM assessment?",
+    "category": "application",
+    "baseline_results": [
+      {
+        "rank": 1,
+        "content": "applications, ethics, and education. The article examines evaluation methods and benchmarks for assessing LLM performance, emphasizing successful and unsuccessful cases. It underlines future challenges in LLM evaluation and emphasizes the significance of evaluating LLMs as a fundamental discipline to support the development of more competent LLMs. Table 1: Comparison between state-of-the-art research Papers LLMLLMModelLLMAPI LLMDataset DomainSpecificLLMTaxonomyLLMArchitectureLLMConfigurations",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 3
+      },
+      {
+        "rank": 2,
+        "content": "A Review on LLM: Architectures, Applications, Open Issues and Challenges  Challenge 9: Evaluation Complexity Evaluation of LLMs presents significant difficulties. Many extant evaluation metrics are insufficient to capture the nuances of model performance, which raises questions about their efficacy. Additionally, these metrics can be susceptible to manipulation or gaming, which may provide an inaccurate image of a models capabilities. To assess LLMs actual performance and limitations, robust and reliable",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 24
+      },
+      {
+        "rank": 3,
+        "content": "of LLMs in academia and industry due to their exceptional performance in various applications. It highlights the growing significance of evaluating LLMs at both the task and societal levels in order to comprehend potential risks. The paper thoroughly analyzes LLM evaluation methods, focusing on three critical dimensions: what to evaluate, where to evaluate, and how to evaluate. It includes tasks such as natural language processing, reasoning, medical applications, ethics, and education. The article",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 3
+      },
+      {
+        "rank": 4,
+        "content": "performance and limitations, robust and reliable evaluation methodologies are required.  Challenge 10: Dynamic Evaluation Needs Frequently, evaluating LLMs entails comparing their outputs to static benchmarks or human-authored ground truth. However, language is dynamic and evolves, and preset evaluation data may not adequately reflect a models adaptability to language and context change. This difficulty underscores the need for evaluation frameworks that are more dynamic and continually updated. 10.3",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 24
+      },
+      {
+        "rank": 5,
+        "content": "domains. Bibliometric analysisof over 5,000 LLMpublications Chang et al. (2023)19  X  X  X X X Assessmentof LLMs Investigate the methodologies employedin evaluating LLM programs, with aspecific focus on the aspects of what,where and how to conduct evaluationsand identified the potential risks andthe future challenge also. Survey and analysisof LLM evaluationapproaches OURS         Detailed reviewon LLMs Our research investigated the history,resources, architectural configuration,domain-specific analysis,",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 3
+      }
+    ],
+    "improved_results": [
+      {
+        "rank": 1,
+        "content": "A Review on LLM: Architectures, Applications, Open Issues and Challenges  Challenge 9: Evaluation Complexity Evaluation of LLMs presents significant difficulties. Many extant evaluation metrics are insufficient to capture the nuances of model performance, which raises questions about their efficacy. Additionally, these metrics can be susceptible to manipulation or gaming, which may provide an inaccurate image of a models capabilities. To assess LLMs actual performance and limitations, robust and reliable",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 24,
+        "rerank_score": 5.834576606750488
+      },
+      {
+        "rank": 2,
+        "content": "performance and limitations, robust and reliable evaluation methodologies are required.  Challenge 10: Dynamic Evaluation Needs Frequently, evaluating LLMs entails comparing their outputs to static benchmarks or human-authored ground truth. However, language is dynamic and evolves, and preset evaluation data may not adequately reflect a models adaptability to language and context change. This difficulty underscores the need for evaluation frameworks that are more dynamic and continually updated. 10.3",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 24,
+        "rerank_score": 3.778547763824463
+      },
+      {
+        "rank": 3,
+        "content": "applications, ethics, and education. The article examines evaluation methods and benchmarks for assessing LLM performance, emphasizing successful and unsuccessful cases. It underlines future challenges in LLM evaluation and emphasizes the significance of evaluating LLMs as a fundamental discipline to support the development of more competent LLMs. Table 1: Comparison between state-of-the-art research Papers LLMLLMModelLLMAPI LLMDataset DomainSpecificLLMTaxonomyLLMArchitectureLLMConfigurations",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 3,
+        "rerank_score": 1.1467466354370117
+      },
+      {
+        "rank": 4,
+        "content": "domains. Bibliometric analysisof over 5,000 LLMpublications Chang et al. (2023)19  X  X  X X X Assessmentof LLMs Investigate the methodologies employedin evaluating LLM programs, with aspecific focus on the aspects of what,where and how to conduct evaluationsand identified the potential risks andthe future challenge also. Survey and analysisof LLM evaluationapproaches OURS         Detailed reviewon LLMs Our research investigated the history,resources, architectural configuration,domain-specific analysis,",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 3,
+        "rerank_score": 0.8676929473876953
+      },
+      {
+        "rank": 5,
+        "content": "of LLMs in academia and industry due to their exceptional performance in various applications. It highlights the growing significance of evaluating LLMs at both the task and societal levels in order to comprehend potential risks. The paper thoroughly analyzes LLM evaluation methods, focusing on three critical dimensions: what to evaluate, where to evaluate, and how to evaluate. It includes tasks such as natural language processing, reasoning, medical applications, ethics, and education. The article",
+        "source": "A_Review_on_Large_Language_Models_Architectures_Ap.pdf",
+        "page": 3,
+        "rerank_score": 0.6727480888366699
+      }
+    ],
+    "baseline_time": 0.019248485565185547,
+    "improved_time": 0.13781237602233887
+  }
+]

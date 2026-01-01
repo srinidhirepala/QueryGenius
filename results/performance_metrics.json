@@ -1,0 +1,22 @@
+{
+  "total_processing_time": 15.558014869689941,
+  "peak_memory_usage_mb": 1185.11328125,
+  "operations": {
+    "document_processing": {
+      "duration_seconds": 11.940376996994019,
+      "memory_used_mb": 31.3828125,
+      "peak_memory_mb": 786.02734375,
+      "chunks_processed": 2820,
+      "documents_processed": 332
+    },
+    "query_processing": {
+      "duration_seconds": 3.617637872695923,
+      "memory_used_mb": 74.01171875,
+      "peak_memory_mb": 1185.11328125,
+      "total_queries": 17,
+      "avg_baseline_time": 0.02012017193962546,
+      "avg_improved_time": 0.19258719332077923,
+      "avg_relevance_score": 5.108810649198644
+    }
+  }
+}
